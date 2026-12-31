@@ -4,7 +4,7 @@
 
 ![Two tenants pay for one flat at the same moment. One payment is accepted and the other is refused.](docs/rent-it-twice.png)
 
-**[Try it in your browser](https://heisinfinityy.github.io/onelet/)** and press **Rent it twice**.
+**[Try it in your browser](https://heisinfinityy.github.io/onelet/)** and press **Rent it twice**. Or **[watch the demo video](https://youtu.be/g_yZm8e-nB8)**.
 
 It runs on the Stellar testnet with play money. The contract has not been audited.
 
